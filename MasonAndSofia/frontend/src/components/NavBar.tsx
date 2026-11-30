@@ -39,14 +39,15 @@ function NavBar({}: Props) {
             <Link to="/info" className={styles.navIcon}>
               Information
             </Link>
+            <Link to="/attendance" className={styles.navIcon}>
+              Attendance
+            </Link>
             {showGames && (
               <Link to="/game" className={styles.navIcon}>
                 Games
               </Link>
             )}
-            <Link to="/travel" className={styles.navIcon}>
-              Travel Tips
-            </Link>
+            
           </motion.div>
         </AnimatePresence>
 
@@ -75,8 +76,8 @@ function NavBar({}: Props) {
             <Link to="/registry" className={styles.navIcon}>
               Registry
             </Link>
-            <Link to="/attendance" className={styles.navIcon}>
-              Attendance
+            <Link to="/travel" className={styles.navIcon}>
+              Travel Tips
             </Link>
           </motion.div>
         </AnimatePresence>
@@ -115,14 +116,14 @@ function NavBar({}: Props) {
             Games
           </Link>
         )}
-        <Link to="/travel" className={styles.navIcon}>
-          Travel Tips
+        <Link to="/attendance" className={styles.navIcon}>
+          Attendance
         </Link>
         <Link to="/registry" className={styles.navIcon}>
           Registry
         </Link>
-        <Link to="/attendance" className={styles.navIcon}>
-          Attendance
+        <Link to="/travel" className={styles.navIcon}>
+          Travel Tips
         </Link>
       </div>
     </>
