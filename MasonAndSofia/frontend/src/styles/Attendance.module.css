@@ -2,7 +2,8 @@
 
 .attendanceScreen {
     min-height: 100vh;
-    background-color: #FFB8D1;
+    /* background-color: #FFB8D1; */
+    background-color: white;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -67,9 +68,10 @@
     .checkboxTwo {
     height: 2rem;
     width: 2rem;
-    background-color: beige;
+    /* background-color: beige; */
+    background-color: white;
     position: relative;
-    border: 2px solid black;
+    border: 2px solid #542D3B;
     border-radius: 2rem;
     transition: 0.2s;
     flex-shrink: 0;
@@ -101,7 +103,8 @@
 }
 
 .actualAttendanceScreen {
-    background-color: #FFB8D1;
+    /* background-color: #FFB8D1; */
+    background-color: white;
 }
 
 .checkbox:after {

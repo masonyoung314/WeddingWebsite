@@ -10,11 +10,12 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    outline: 1px solid #542D3B;
 }
 
 .card:hover {
     transform: translateY(-5px);
-    box-shadow: 1px 2px 1px rgba(0, 0, 0, 0.2);
+    box-shadow: 2px 4px 2px rgba(0, 0, 0, 0.2);
 }
 
 .buySection {
@@ -49,7 +50,8 @@
 
 .buyBtn {
     /* text-decoration: none; */
-    color: #E75480;
+    /* color: #E75480; */
+    color: #542D3B;
 }
 
 .link {

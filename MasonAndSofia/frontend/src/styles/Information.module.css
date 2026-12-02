@@ -15,7 +15,8 @@ p {
 .infoPage {
     min-height: 100vh;
     min-width: 100vw;
-    background-color: #FFB8D1;
+    /* background-color: #FFB8D1; */
+    background-color: white;
     display: block;
     text-align: center;
 }

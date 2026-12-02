@@ -6,7 +6,8 @@
     text-align: center;
     /* justify-content: center; */
     flex-direction: column;
-    background-color: #FFB8D1;
+    /* background-color: #FFB8D1; */
+    background-color: white;
     min-height: 100vh;
     min-width: 100vw;
 }

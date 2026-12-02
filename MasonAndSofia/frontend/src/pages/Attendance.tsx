@@ -76,12 +76,12 @@ const Attendance = () => {
         <ul style={{listStyle: 'none'}} className={styles.checkboxesContainer}>
           {guests.map((guest) => (
             <li key={guest.id} className={styles.checkboxes}>
-              <label className={styles.guestNameLabel}>
+              <label className={styles.guestNameLabel} style={{color: "#542D3B"}}>
                 {guest.name}
               </label>
 
               <label className={styles.checkboxLabel}>
-                <input type='radio' checked={guest.attending === true} onChange={() => handleBoxChange(guest.id, true)} />
+                <input type='radio' checked={guest.attending === true} onChange={() => handleBoxChange(guest.id, true)}   />
                 <span className={styles.checkbox}></span>
               </label>
 
