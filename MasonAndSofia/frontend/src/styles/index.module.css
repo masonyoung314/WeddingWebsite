@@ -4,6 +4,10 @@ html {
   scroll-behavior: smooth;
 }
 
+@view-transition {
+  navigation: auto;
+}
+
 .homePage {
     min-height: 100vh;
     background-color: #FFB8D1;
