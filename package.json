@@ -1,6 +1,7 @@
 {
   "dependencies": {
     "@dataconnect/generated": "file:src/dataconnect-generated",
+    "nodemailer": "^10.6.3",
     "react-router-dom": "^7.15.1"
   }
 }

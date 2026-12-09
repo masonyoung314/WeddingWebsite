@@ -67,6 +67,9 @@ const TravelTips = () => {
                 img2={venezuelan2}
                 img3={venezuelan3}
             />
+
+            <hr className={styles.sectionBreak} />
+
             <TravelTipsFood
                 cuisine="Cheesecake"
                 restaurant="FloBakery"
@@ -85,6 +88,9 @@ const TravelTips = () => {
                 img2={por2}
                 img3={por3}
             />
+
+            <hr className={styles.sectionBreak} />
+            
             <TravelTipsFood
                 cuisine="Premium Burgers and Pizza"
                 restaurant="400 grados"
