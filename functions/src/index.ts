@@ -75,7 +75,7 @@ async function sendEmail(name: string, total: number, attending: boolean) {
 }
 
 exports.notifyOnUpdate = onDocumentUpdated("attendees/{attendeeId}",
-  async (event: any) => {
+  async (event) => {
   // const userId: string = event.params.userId;
 
     const userInfoBefore = event.data?.before.data();
