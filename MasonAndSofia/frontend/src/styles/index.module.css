@@ -30,6 +30,8 @@ html {
     width: 35rem;
     height: auto;
     margin: 2rem;
+    padding-right: 2rem;
+    padding-left: 2rem;
 }
 
 .saveDate2 {
