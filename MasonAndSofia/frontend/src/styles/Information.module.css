@@ -12,6 +12,27 @@ p {
     font-family: 'Cormorant', serif;
 }
 
+.flipInvitations {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 5rem;
+    padding-top: 3rem;
+    flex-direction: column;
+}
+
+.fakeImg {
+    background-color: gray;
+}
+
+.inviteImgs {
+}
+/* .img1 { */
+    /* width: 20rem; */
+    /* height: auto; */
+
+/* } */
+
 .infoPage {
     min-height: 100vh;
     min-width: 100vw;

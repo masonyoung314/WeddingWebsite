@@ -1,15 +1,41 @@
+import HTMLFlipBook from 'react-pageflip';
 import styles from '../styles/Information.module.css';
 import NavBar from '../components/NavBar';
 import pinterest from '../assets/Pinterest.svg';
 import outfitOne from '../assets/Outfit1.png';
 import outfitTwo from '../assets/Outfit2.png';
 import outfitThree from '../assets/Outfit3.png';
+import invite1 from '../assets/InvitationsOne.PNG';
+import invite2 from '../assets/InvitationsTwo.PNG';
 
 const Information = () => {
   return (
     <>
       <div className={styles.infoPage}>
         <NavBar />
+        <div className={styles.flipInvitations}>
+          <HTMLFlipBook width={400} 
+            height={564}
+            maxShadowOpacity={0.5} 
+            drawShadow={true} 
+            // showCover={true} 
+            className={styles.inviteImgs}
+          >
+            <div className={styles.fakeImg}>
+
+            </div>
+            <div className={styles.img1}>
+              <img src={invite1} />
+           </div>
+            <div className={styles.img2}>
+              <img src={invite1} />
+            </div>
+            <div className={styles.img2}>
+              <img src={invite2} />
+            </div>
+          </HTMLFlipBook>
+          <p style={{color: "#542D3B"}}>Click or drag the invitation to open it.</p>
+        </div>
         <h1 className={styles.arriveTitle}>How to Arrive</h1>
         <p style={{color: "#542D3B"}}> We can't wait to celebrate with you! </p>
         <div className={styles.locationDiv}>

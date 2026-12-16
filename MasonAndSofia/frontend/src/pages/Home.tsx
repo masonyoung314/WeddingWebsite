@@ -1,7 +1,5 @@
 import Countdown from '../components/Countdown';
 import styles from '../styles/index.module.css';
-import invite1 from '../assets/InvitationsOne.PNG';
-import invite2 from '../assets/InvitationsTwo.PNG';
 // import one from '../assets/saveTheDate1.png';
 // import two from '../assets/saveTheDate2.png';
 // import both from '../assets/MasonAndSofiaEngagementForWeb.jpg';
@@ -30,10 +28,8 @@ function Home({}: Props) {
       <div className={styles.homePage}>
         <NavBar/>
         <Countdown />
-        <div className={styles.images}>
-          <img className={styles.saveDate1} src={invite1} id="imgOne"/> 
-          {/* <img className={styles.saveDate2} src={invite2} id="imgTwo"/>  */}
-        </div>
+          {/* <img className={styles.saveDate1} src={invite1} id="imgOne"/>  */}
+          {/* <img className={styles.saveDate2} src={invite1} id="imgTwo"/>  */}
       </div>
     </>
   )
