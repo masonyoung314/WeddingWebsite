@@ -3,8 +3,8 @@ import styles from '../styles/Information.module.css';
 import NavBar from '../components/NavBar';
 import pinterest from '../assets/Pinterest.svg';
 import outfitOne from '../assets/Outfit1.png';
-import outfitTwo from '../assets/Outfit2.png';
-import outfitThree from '../assets/Outfit3.png';
+// import outfitTwo from '../assets/Outfit2.png';
+// import outfitThree from '../assets/Outfit3.png';
 import invite1 from '../assets/InvitationsOne.png';
 import invite2 from '../assets/InvitationsTwo.png';
 
@@ -82,8 +82,8 @@ const Information = () => {
           <div className={styles.imagesDivContainer}>
             <div className={styles.imagesDiv}>
               <img className={styles.imageOne} src={outfitOne} style={{width: "400px", height: "700px", borderRadius:"1rem"}} />
-              <img className={styles.imageTwo} src={outfitTwo} style={{width: "400px", height: "700px", borderRadius:"1rem"}} />
-              <img className={styles.imageThree} src={outfitThree} style={{width: "400px", height: "700px", borderRadius:"1rem"}} />
+              {/* <img className={styles.imageTwo} src={outfitTwo} style={{width: "400px", height: "700px", borderRadius:"1rem"}} /> */}
+              {/* <img className={styles.imageThree} src={outfitThree} style={{width: "400px", height: "700px", borderRadius:"1rem"}} /> */}
             </div>
           </div>
         </div>
