@@ -124,6 +124,7 @@ p {
 }
 
 .imageOne, .imageTwo, .imageThree {
+    height: 20rem;
     transition: 0.3s;
 
 }
@@ -159,4 +160,7 @@ img,video{max-width:100%;height:auto;}
 @media (max-width:480px){
   body{overflow-x:hidden;}
   *{max-width:100%;}
+    .imageOne, .imageTwo, .imageThree {
+        height: 10rem;
+    }
 }

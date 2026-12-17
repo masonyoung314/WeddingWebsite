@@ -5,8 +5,8 @@ import pinterest from '../assets/Pinterest.svg';
 import outfitOne from '../assets/Outfit1.png';
 import outfitTwo from '../assets/Outfit2.png';
 import outfitThree from '../assets/Outfit3.png';
-import invite1 from '../assets/InvitationsOne.PNG';
-import invite2 from '../assets/InvitationsTwo.PNG';
+import invite1 from '../assets/InvitationsOne.png';
+import invite2 from '../assets/InvitationsTwo.png';
 
 const Information = () => {
   return (
@@ -14,12 +14,30 @@ const Information = () => {
       <div className={styles.infoPage}>
         <NavBar />
         <div className={styles.flipInvitations}>
-          <HTMLFlipBook width={400} 
-            height={564}
-            maxShadowOpacity={0.5} 
-            drawShadow={true} 
-            // showCover={true} 
-            className={styles.inviteImgs}
+          <HTMLFlipBook
+              width={400}
+              height={564}
+              size="fixed"
+              minWidth={300}
+              maxWidth={600}
+              minHeight={400}
+              maxHeight={800}
+              startPage={0}
+              drawShadow={true}
+              flippingTime={800}
+              usePortrait={true}
+              startZIndex={0}
+              autoSize={true}
+              maxShadowOpacity={0.5}
+              showCover={false}
+              mobileScrollSupport={true}
+              clickEventForward={true}
+              useMouseEvents={true}
+              swipeDistance={30}
+              showPageCorners={true}
+              disableFlipByClick={false}
+              style={{}}
+              className={styles.inviteImgs}
           >
             <div className={styles.fakeImg}>
 
@@ -64,8 +82,9 @@ const Information = () => {
             </div>
           </div>
         </div>
-        <p className={styles.longDressesText} style={{color: "#542D3B", paddingBottom: "1rem"}}>Long dresses and vibrant colors are encouraged! </p>
-        
+        <p className={styles.longDressesText} style={{color: "#542D3B", paddingBottom: "1rem", paddingLeft: "2rem", paddingRight: "2rem"}}>Long dresses and vibrant colors are encouraged! </p>
+        <p className={styles.longDressesText} style={{color: "#542D3B", paddingBottom: "1rem", paddingLeft: "2rem", paddingRight: "2rem"}}>We ask that you please refrain from wearing white, red, or very light/pale colors.</p>
+        <p className={styles.longDressesText} style={{color: "#542D3B", paddingBottom: "2rem", paddingLeft: "2rem", paddingRight: "2rem"}}>We recommend bringing bringing a light jacket or swewater, as it can become chilly at night.</p>
         <div className={styles.pinSection}>
           <p className={styles.visitPin}>* Please visit our Pinterest by clicking on the logo below for more outfit inspiration</p>
           <a href="https://pin.it/1ANYAhN30">
