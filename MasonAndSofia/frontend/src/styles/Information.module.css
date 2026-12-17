@@ -64,6 +64,11 @@ p {
     font-family: 'Cormorant', serif;
 }
 
+.elegantText {
+    padding-left: 2rem;
+    padding-right:2rem;
+}
+
 .pin {
     transition: filter 0.3s ease;
 }
@@ -78,6 +83,8 @@ p {
     padding-bottom: 1rem;
     color: #542D3B;
     font-family: 'Cormorant', serif;
+    padding-left: 2rem;
+    padding-right: 2rem;
 }
 
 /* .dressBullets {
@@ -139,6 +146,10 @@ p {
     align-items: center;
     flex-direction: column;
     width: 100%;
+}
+.list {
+    text-align: left;
+    list-style-type: "- ";
 }
 
 

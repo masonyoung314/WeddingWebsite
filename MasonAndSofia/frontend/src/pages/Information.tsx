@@ -29,7 +29,7 @@ const Information = () => {
               startZIndex={0}
               autoSize={true}
               maxShadowOpacity={0.5}
-              showCover={false}
+              showCover={true}
               mobileScrollSupport={true}
               clickEventForward={true}
               useMouseEvents={true}
@@ -39,18 +39,17 @@ const Information = () => {
               style={{}}
               className={styles.inviteImgs}
           >
-            <div className={styles.fakeImg}>
+            {/* <div className={styles.fakeImg}> */}
 
-            </div>
+            {/* </div> */}
             <div className={styles.img1}>
               <img src={invite1} />
            </div>
             <div className={styles.img2}>
-              <img src={invite1} />
-            </div>
-            <div className={styles.img2}>
               <img src={invite2} />
             </div>
+            {/* <div className={styles.img2}> */}
+            {/* </div> */}
           </HTMLFlipBook>
           <p style={{color: "#542D3B"}}>Click or drag the invitation to open it.</p>
         </div>
@@ -71,9 +70,15 @@ const Information = () => {
 
         <hr className={styles.divider}/>
 
-        <div className={styles.dressInfoDiv}> 
+        <div className={styles.dressInfoDiv}>
           <h1 className={styles.dressCode}>Dress Code</h1>
-          <h3 className={styles.elegantText} style={{color: "#8C113D", paddingBottom: "1rem"}}><i>Elegant & Colorful</i></h3>
+          <ul className={styles.list}>
+          <li><h3 className={styles.elegantText} style={{color: "#8C113D", paddingBottom: "1rem"}}><i>Elegant & Colorful</i></h3></li>
+          <li><h3 className={styles.longDressesText} style={{color: "#8C113D", paddingBottom: "1rem", paddingLeft: "2rem", paddingRight: "2rem"}}><i>Long dresses</i></h3></li>
+          <li><h3 className={styles.longDressesText} style={{color: "#8C113D", paddingBottom: "1rem", paddingLeft: "2rem", paddingRight: "2rem"}}><i>Vibrant colors</i></h3></li>
+          <li><h3 className={styles.longDressesText} style={{color: "#8C113D", paddingBottom: "1rem", paddingLeft: "2rem", paddingRight: "2rem"}}><i>No white, red, or very light/pale colors</i></h3></li>
+          <li><h3 className={styles.longDressesText} style={{color: "#8C113D", paddingBottom: "2rem", paddingLeft: "2rem", paddingRight: "2rem"}}><i>Bring a light jacket or sweater</i></h3></li>
+          </ul>
           <div className={styles.imagesDivContainer}>
             <div className={styles.imagesDiv}>
               <img className={styles.imageOne} src={outfitOne} style={{width: "400px", height: "700px", borderRadius:"1rem"}} />
@@ -82,9 +87,6 @@ const Information = () => {
             </div>
           </div>
         </div>
-        <p className={styles.longDressesText} style={{color: "#542D3B", paddingBottom: "1rem", paddingLeft: "2rem", paddingRight: "2rem"}}>Long dresses and vibrant colors are encouraged! </p>
-        <p className={styles.longDressesText} style={{color: "#542D3B", paddingBottom: "1rem", paddingLeft: "2rem", paddingRight: "2rem"}}>We ask that you please refrain from wearing white, red, or very light/pale colors.</p>
-        <p className={styles.longDressesText} style={{color: "#542D3B", paddingBottom: "2rem", paddingLeft: "2rem", paddingRight: "2rem"}}>We recommend bringing bringing a light jacket or swewater, as it can become chilly at night.</p>
         <div className={styles.pinSection}>
           <p className={styles.visitPin}>* Please visit our Pinterest by clicking on the logo below for more outfit inspiration</p>
           <a href="https://pin.it/1ANYAhN30">
