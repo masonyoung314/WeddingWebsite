@@ -123,11 +123,12 @@ p {
 }
 
 .imagesDiv {
-    display: grid;
+    display: flex;
     justify-content: center;
+    align-items: center;
     width: 75%;
-    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-    gap: 0.5rem;
+    /* grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); */
+    /* gap: 0.5rem; */
 }
 
 .imageOne, .imageTwo, .imageThree {
