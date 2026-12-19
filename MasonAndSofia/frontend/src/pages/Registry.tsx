@@ -7,6 +7,7 @@ import creami from '../assets/creami.png';
 import printer from '../assets/printer.png';
 import airFryer from '../assets/airFryer.png';
 import blender from '../assets/blender.png';
+import blankets from '../assets/blankets.png';
 
 type Props = {}
 
@@ -24,6 +25,7 @@ function Registry({}: Props) {
             <AmazonCards amazonLink='https://link.amazon/B03iCa2Us' picture={printer} />
             <AmazonCards amazonLink='https://link.amazon/B07wKcUQi' picture={airFryer} />
             <AmazonCards amazonLink='https://link.amazon/B0gEDeUcs' picture={blender} />
+            <AmazonCards amazonLink='https://link.amazon/B0i6pgn3J' picture={blankets} />
           </div>
           <div className={styles.footer} style={{color: "#542D3B"}}>As an Amazon Affiliate, I earn from qualifying purchases.</div>
         </div>
