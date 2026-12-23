@@ -143,7 +143,7 @@ const Attendance = () => {
                 <input type='radio' checked={guest.attending === false} onChange={() => handleBoxChange(guest.id, false)}/>
                 <span className={styles.checkboxTwo}></span>
               </label>
-              <input className={styles.restrictions} type="text" onChange={(e: React.ChangeEvent<HTMLInputElement>) => handleRestriction(guest.id, e.target.value)} value={guest.restrictions}/>
+              <input className={styles.restrictions} type="text" onChange={(e: React.ChangeEvent<HTMLInputElement>) => handleRestriction(guest.id, e.target.value)} placeholder={`${guest.name}'s restrictions`} value={guest.restrictions}/>
               <button className={styles.submitBtn} type="submit" onClick={() => submitRestrictions(guest.id)}>Submit</button>
             </li>
           ))}
