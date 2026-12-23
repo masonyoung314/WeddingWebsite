@@ -78,7 +78,7 @@
 }
 
 .submitBtn {
-    width: 4rem;
+    min-width: 4rem;
     height: 2rem;
     border: 2px solid;
     color: #542D3B;

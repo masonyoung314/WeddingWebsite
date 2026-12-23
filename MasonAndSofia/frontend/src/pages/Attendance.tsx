@@ -109,6 +109,7 @@ const Attendance = () => {
       restrictions: guest.restrictions,
       lastUpdated: serverTimestamp()
     });
+    alert("Thank you for submiting your dietary restriction!");
   };
 
   if (loading) {
