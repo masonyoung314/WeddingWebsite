@@ -77,7 +77,16 @@ async function sendEmail(name: string, total: number, restrictions: string,
        There are now ${total} confirmed guests.`;
     } else {
       message = `${name} has now set their dietary restrictions. 
-      The current dietary restrictions are: ${restrictionsMap}`;
+      The current dietary restrictions are: `;
+      const iterator = restrictionsMap.entries();
+      for (const [name, restriction] of iterator) {
+        message += `${name}: ${restriction}`;
+        if (iterator.next().done === false) {
+          message += ",";
+        } else {
+          message += ".";
+        }
+      }
     }
     await transporter.sendMail({
       from: process.env.EMAIL_USER,
