@@ -43,9 +43,18 @@ const db = getFirestore();
  *
  * @param {string} name - Name of the attendee.
  * @param {number} total - Total number of confirmed guests.
+ * @param {string} restrictions - Dietary restrictions or other
+ * accommodations provided by the attendee.
  * @param {boolean} attending - Whether the attendee is attending.
+ * @param {Map<string, string>} restrictionsMap - Map of attendee
+ * IDs to their respective restrictions.
+ * @param {boolean} change - Whether the RSVP update represents a change
+ * in attendance.
  */
-async function sendEmail(name: string, total: number, attending: boolean) {
+async function sendEmail(name: string, total: number, restrictions: string,
+  attending: boolean, restrictionsMap: Map<string, string>, change: boolean) {
+  // call functions with change == 1 for attendance, change == 0 for change
+  // in restrictions
   try {
     const transporter = nodemailer.createTransport({
       host: "smtp.gmail.com",
@@ -61,13 +70,20 @@ async function sendEmail(name: string, total: number, attending: boolean) {
       throw new Error("Missing email credentials.");
     }
 
+    let message = "";
+    if (change) {
+      message = `${name} has now ${attending ? "confirmed" : "declined"} 
+      their spot at the wedding.
+       There are now ${total} confirmed guests.`;
+    } else {
+      message = `${name} has now set their dietary restrictions. 
+      The current dietary restrictions are: ${restrictionsMap}`;
+    }
     await transporter.sendMail({
       from: process.env.EMAIL_USER,
       to: [process.env.EMAIL_RECEIVER_ONE!, process.env.EMAIL_RECEIVER_TWO!],
       subject: "NEW WEDDING RSVP",
-      text: `${name} has now ${attending ? "confirmed" : "declined"} 
-      their spot at the wedding.
-       There are now ${total} confirmed guests.`,
+      text: message,
     });
   } catch (error) {
     console.error("Error sending email:", error);
@@ -83,13 +99,12 @@ export const notifyOnUpdate = onDocumentUpdated("attendees/{attendeeId}",
 
     if (!userInfoBefore || !userInfoAfter) return;
 
-    if (userInfoBefore.attending == userInfoAfter.attending) return;
-
-    const name: string = userInfoAfter.name;
-
     let total = 0;
 
     const guests = db.collection("attendees");
+    let change: boolean;
+    change = true;
+    if (userInfoBefore.attending !== userInfoAfter.attending) change = true;
 
     const q = guests.where("attending", "==", true);
 
@@ -98,6 +113,28 @@ export const notifyOnUpdate = onDocumentUpdated("attendees/{attendeeId}",
     total = snapshot.data().count;
 
     console.log(total);
+    if (userInfoBefore.restrictions !== userInfoAfter.restrictions) {
+      change = false;
+    }
 
-    await sendEmail(name, total, userInfoAfter.attending);
+    const userRestrictions = new Map<string, string>();
+    if (!change) {
+      const snapshot = await db
+        .collection("attendees")
+        .where("restrictions", "!=", "")
+        .get();
+      snapshot.forEach((doc:any) => {
+        const data = doc.data();
+        if (typeof data.name === "string" &&
+          typeof data.restrictions === "string") {
+          userRestrictions.set(data.name, data.restrictions);
+        }
+      });
+    }
+    const name: string = userInfoAfter.name;
+
+
+    await sendEmail(name, total, userInfoAfter.attending,
+      userInfoAfter.restrictions, userRestrictions, change);
   });
+
